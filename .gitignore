@@ -25,8 +25,6 @@ celerybeat-schedule
 celerybeat-schedule.*
 
 # Secrets and local config
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -43,4 +41,4 @@ pg_password.txt
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/
+config.bat
